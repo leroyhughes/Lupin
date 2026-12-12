@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.csv
+*.mp4
+*.pt
+*.pth
+frames/
+detections/
+datasets/
+runs/
+*.jpg
+*.png
+*.onnx
+.env
